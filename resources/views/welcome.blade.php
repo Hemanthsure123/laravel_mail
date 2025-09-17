@@ -1,0 +1,1 @@
+<a href="{{ route('register.show') }}" class="btn btn-primary">Register</a>
